@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}Gildanet Consulting Technology{% endblock %}</title>
+<link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<!-- Animation Library AOS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER FIXE -->
+<header class="site-header">
+  <div class="container header-flex">
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo" class="site-logo">
+      <span class="site-title">Gildanet Consulting Technology</span>
+    </div>
+    <nav class="site-nav">
+      <a href="#hero">Accueil</a>
+      <a href="#services">Nos services</a>
+      <a href="#portfolio">Nos projets</a>
+      <a href="#about">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div id="datetime" class="header-datetime"></div>
+  </div>
+</header>
+
+<!-- HERO PARALLAX -->
+<section id="hero" class="hero-section">
+  <div class="hero-overlay"></div>
+  <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+    <h1>Transformez vos idées en projets digitaux performants</h1>
+    <p>Solutions innovantes pour les entreprises et entrepreneurs ambitieux</p>
+    <a href="#services" class="btn-primary">Découvrez nos services</a>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services" class="services-section">
+  <h2 class="section-title" data-aos="fade-right">Nos Services</h2>
+  <div class="services-grid">
+    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+      <h3>Développement Web</h3>
+      <p>Création de sites web modernes, responsives et performants.</p>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+      <h3>Applications Mobiles</h3>
+      <p>Applications mobiles pour iOS et Android adaptées à votre business.</p>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+      <h3>Marketing Digital</h3>
+      <p>Stratégies digitales pour augmenter votre visibilité et vos ventes.</p>
+    </div>
+    <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+      <h3>Conseil IT</h3>
+      <p>Accompagnement et audit pour optimiser vos systèmes informatiques.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section id="portfolio" class="portfolio-section">
+  <h2 class="section-title" data-aos="fade-left">Nos Projets</h2>
+  <div class="portfolio-grid">
+    <div class="portfolio-card" data-aos="zoom-in"><img src="{{ url_for('static', filename='images/projet1.jpg') }}" alt="Projet 1"></div>
+    <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="100"><img src="{{ url_for('static', filename='images/projet2.jpg') }}" alt="Projet 2"></div>
+    <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="200"><img src="{{ url_for('static', filename='images/projet3.jpg') }}" alt="Projet 3"></div>
+    <div class="portfolio-card" data-aos="zoom-in" data-aos-delay="300"><img src="{{ url_for('static', filename='images/projet4.jpg') }}" alt="Projet 4"></div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section" data-aos="fade-up">
+  <h2 class="section-title">À propos de nous</h2>
+  <p>Gildanet Consulting Technology accompagne les entreprises dans leur transformation digitale avec des solutions innovantes et adaptées. Notre objectif est de maximiser vos performances et votre visibilité en ligne.</p>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section" data-aos="fade-up">
+  <h2 class="section-title">Contactez-nous</h2>
+  <form action="#" class="contact-form">
+    <input type="text" placeholder="Votre nom" required>
+    <input type="email" placeholder="Votre email" required>
+    <textarea placeholder="Votre message" required></textarea>
+    <button type="submit" class="btn-primary">Envoyer</button>
+  </form>
+</section>
+
+<!-- BOUTON FLOTTANT -->
+<a href="#contact" class="btn-floating">Contactez-nous</a>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <h4>À propos</h4>
+      <p>Gildanet Consulting Technology offre des solutions digitales innovantes pour transformer vos idées en projets concrets et performants.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Liens rapides</h4>
+      <ul>
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>Email: info@monsite.com</p>
+      <p>Téléphone: +257 123 456 789</p>
+      <p>Adresse: Bujumbura, Burundi</p>
+    </div>
+    <div class="footer-col">
+      <h4>Suivez-nous</h4>
+      <div class="social-links">
+        <a href="#" class="social-icon">F</a>
+        <a href="#" class="social-icon">T</a>
+        <a href="#" class="social-icon">L</a>
+        <a href="#" class="social-icon">I</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Gildas. Tous droits réservés. | Contact : info@monsite.com</p>
+  </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({ once: true });
+
+  function updateDateTime() {
+      const now = new Date();
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      const dateStr = now.toLocaleDateString('fr-FR', options);
+      const timeStr = now.toLocaleTimeString('fr-FR');
+      document.getElementById('datetime').innerHTML = `${dateStr} | ${timeStr}`;
+  }
+  setInterval(updateDateTime, 1000);
+  updateDateTime();
+</script>
+
+</body>
+</html>

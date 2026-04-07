@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts Manager</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Header statique -->
+    <header>
+        <h1>📇 Contacts Manager</h1>
+        <nav>
+            <a href="{{ url_for('index') }}">Accueil</a> |
+            <a href="#apropos">À propos</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="add-contact">
+            <h2>Ajouter un contact</h2>
+            <form method="POST" action="{{ url_for('index') }}">
+                <input type="text" name="name" placeholder="Nom" required>
+                <input type="text" name="phone" placeholder="Téléphone" required>
+                <button type="submit">Ajouter</button>
+            </form>
+        </section>
+
+        <section class="search-contact">
+            <h2>Rechercher un contact</h2>
+            <form method="GET" action="{{ url_for('search_contact') }}">
+                <input type="text" name="query" placeholder="Nom à chercher" value="{{ search|default('') }}">
+                <button type="submit">Rechercher</button>
+            </form>
+        </section>
+
+        <section class="contact-list">
+            <h2>Liste des contacts</h2>
+            <ul id="contacts">
+                {% for name, phone in contacts.items() %}
+                    <li class="fade-in"><strong>{{ name }}</strong>: {{ phone }}</li>
+                {% else %}
+                    <li>Aucun contact trouvé</li>
+                {% endfor %}
+            </ul>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <p>Application de gestion des contacts développée par Gildanet Consulting Technology. Interface moderne et réactive avec animations CSS.</p>
+        </section>
+    </main>
+
+    <!-- Footer statique -->
+    <footer>
+        <p>© 2026 Gildanet Consulting Technology | Tous droits réservés</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
